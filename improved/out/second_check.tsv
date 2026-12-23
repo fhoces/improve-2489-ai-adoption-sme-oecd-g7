@@ -1,0 +1,37 @@
+question	what	this code	against	note
+1	wave 202512	collected 06/02/2025 to 06/15/2025	asks about 05/19/2025 to 06/01/2025	published 06/19/2025
+1	wave 202513	collected 06/16/2025 to 06/29/2025	asks about 06/02/2025 to 06/15/2025	published 07/03/2025
+1	wave 202514	collected 06/30/2025 to 07/13/2025	asks about 06/16/2025 to 06/29/2025	published 07/17/2025
+1	Figure A.2, United States, by collection date	1.669	1.668 drawn	waves 202512 and 202513
+1	Figure A.1, United States 2023, by collection date	4.90	4.92 drawn	waves 202325 and 202326; one pixel is 0.05, rounding of the shares up to 0.05
+1	Figure A.1, United States 2024, by collection date	6.20	6.20 drawn	waves 202425 and 202426; one pixel is 0.05, rounding of the shares up to 0.05
+1	Figure A.1, United States 2025, by collection date	9.25	9.23 drawn	waves 202512 and 202513; one pixel is 0.05, rounding of the shares up to 0.05
+1	Figure A.2, United States, by the period the question asks about	1.528	1.668 drawn	waves 202513 and 202514
+1	Figure A.1, United States 2023, by the period the question asks about	4.75	4.92 drawn	waves 202326 and 202401; one pixel is 0.05, rounding of the shares up to 0.05
+1	Figure A.1, United States 2024, by the period the question asks about	6.15	6.20 drawn	waves 202426 and 202501; one pixel is 0.05, rounding of the shares up to 0.05
+1	Figure A.1, United States 2025, by the period the question asks about	9.30	9.23 drawn	waves 202513 and 202514; one pixel is 0.05, rounding of the shares up to 0.05
+2	pairs of neighboring waves, 202319 to 202520, within 4 percent of the drawn bar	9 of 53		202326 and 202401: 1.695; 202404 and 202405: 1.716; 202413 and 202414: 1.636; 202507 and 202508: 1.655; 202512 and 202513: 1.669; 202514 and 202515: 1.607; 202517 and 202518: 1.682; 202518 and 202519: 1.723; 202519 and 202520: 1.723
+2	the same, within 0.01 of the drawn bar	1 of 53		202512 and 202513: 1.6687
+3	ratio when each share is off by its rounding (0.05 points)	1.652 to 1.686	1.668 drawn	
+3	standard error of the ratio, the four errors taken as independent	0.15		95 percent range 1.37 to 1.97
+3	the same by simulation, 200,000 draws	0.15		95 percent range 1.38 to 1.98
+4	width of the 4 percent band, either way	0.067	0.297	against the survey's error, either way
+4	draws of the simulation that fall within 4 percent of the drawn bar	34 percent		a fresh sample of firms would often miss: the band tests the calculation, not the survey
+5	S_GE250: computed with every area that is not a member country removed	40.005	40 in the paper	no change: only country shares enter
+5	S_GE250: newest value of 2024 or the 0 years before	43.55	40 in the paper	24 countries; difference +8.9%
+5	S_GE250: newest value of 2024 or the 1 years before	43.63	40 in the paper	26 countries; difference +9.1%
+5	S_GE250: newest value of 2024 or the 2 years before	41.91	40 in the paper	28 countries; difference +4.8%
+5	S_GE250: newest value of 2024 or the 3 years before	40.01	40 in the paper	31 countries; difference +0.0%
+5	S_GE250: newest value of 2024 or the 4 years before	37.75	40 in the paper	34 countries; difference -5.6%
+5	S50T249: computed with every area that is not a member country removed	20.444	20.4 in the paper	no change: only country shares enter
+5	S50T249: newest value of 2024 or the 0 years before	22.32	20.4 in the paper	24 countries; difference +9.4%
+5	S50T249: newest value of 2024 or the 1 years before	22.70	20.4 in the paper	26 countries; difference +11.3%
+5	S50T249: newest value of 2024 or the 2 years before	21.73	20.4 in the paper	28 countries; difference +6.5%
+5	S50T249: newest value of 2024 or the 3 years before	20.44	20.4 in the paper	31 countries; difference +0.2%
+5	S50T249: newest value of 2024 or the 4 years before	19.22	20.4 in the paper	34 countries; difference -5.8%
+5	S10T49: computed with every area that is not a member country removed	11.919	11.9 in the paper	no change: only country shares enter
+5	S10T49: newest value of 2024 or the 0 years before	12.82	11.9 in the paper	24 countries; difference +7.7%
+5	S10T49: newest value of 2024 or the 1 years before	13.18	11.9 in the paper	26 countries; difference +10.7%
+5	S10T49: newest value of 2024 or the 2 years before	12.62	11.9 in the paper	28 countries; difference +6.0%
+5	S10T49: newest value of 2024 or the 3 years before	11.92	11.9 in the paper	31 countries; difference +0.2%
+5	S10T49: newest value of 2024 or the 4 years before	11.20	11.9 in the paper	34 countries; difference -5.9%

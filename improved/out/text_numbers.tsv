@@ -1,0 +1,30 @@
+paper page	number	kind	paper	value	difference	within 4 percent	rounds to the paper	how
+page 10	OECD 2024 or latest, 250 or more employees	computed	40	40.005	+0.0%	yes	yes	mean of 31 countries, 2024 or the three years before (the OECD's rule), copy of 16 July 2025
+page 10	OECD 2024 or latest, 250 or more employees	computed, other choice	40	37.751	-5.6%	no	no	mean of 34 countries, 2024 back to 2020 (the countries of Figure 2), copy of 16 July 2025
+page 10	OECD 2024 or latest, 250 or more employees	computed, table of today	40	40.700	+1.7%	yes	no	mean of 31 countries, the OECD's rule, table served on 23 December 2026
+page 10	OECD 2024 or latest, 250 or more employees	looked up	40	40.005	+0.0%	yes	yes	the table's own OECD cell, copy of 16 July 2025
+page 10	OECD 2024 or latest, 50 to 249 employees	computed	20.4	20.444	+0.2%	yes	yes	mean of 31 countries, 2024 or the three years before (the OECD's rule), copy of 16 July 2025
+page 10	OECD 2024 or latest, 50 to 249 employees	computed, other choice	20.4	19.223	-5.8%	no	no	mean of 34 countries, 2024 back to 2020 (the countries of Figure 2), copy of 16 July 2025
+page 10	OECD 2024 or latest, 50 to 249 employees	computed, table of today	20.4	20.769	+1.8%	yes	no	mean of 31 countries, the OECD's rule, table served on 23 December 2026
+page 10	OECD 2024 or latest, 50 to 249 employees	looked up	20.4	20.444	+0.2%	yes	yes	the table's own OECD cell, copy of 16 July 2025
+page 10	OECD 2024 or latest, 10 to 49 employees	computed	11.9	11.919	+0.2%	yes	yes	mean of 31 countries, 2024 or the three years before (the OECD's rule), copy of 16 July 2025
+page 10	OECD 2024 or latest, 10 to 49 employees	computed, other choice	11.9	11.195	-5.9%	no	no	mean of 34 countries, 2024 back to 2020 (the countries of Figure 2), copy of 16 July 2025
+page 10	OECD 2024 or latest, 10 to 49 employees	computed, table of today	11.9	12.147	+2.1%	yes	no	mean of 31 countries, the OECD's rule, table served on 23 December 2026
+page 10	OECD 2024 or latest, 10 to 49 employees	looked up	11.9	11.919	+0.2%	yes	yes	the table's own OECD cell, copy of 16 July 2025
+pages 6 and 10	OECD, large over small firms	computed	more than 3	3.356		yes		from the two default averages above
+page 9	OECD 2020, 10 or more employees	computed	5.6	5.623	+0.4%	yes	yes	mean of 32 countries, the OECD's rule, copy of 16 July 2025
+page 9	OECD 2024, 10 or more employees	computed	14	13.999	-0.0%	yes	yes	mean of 31 countries, the OECD's rule, copy of 16 July 2025
+page 12	OECD 2024, information and communication, 'almost 45'	computed	45	44.456	-1.2%	yes		the OECD's rule, copy of 16 July 2025
+page 12	OECD 2024, professional services, 'more than 25'	computed	25	25.891	+3.6%	yes		the OECD's rule, copy of 16 July 2025
+page 12	OECD 2024, construction	computed	7.2	7.241	+0.6%	yes	yes	the OECD's rule, copy of 16 July 2025
+page 12	OECD 2024, accommodation and food	computed	7.8	7.842	+0.5%	yes	yes	the OECD's rule, copy of 16 July 2025
+page 12	OECD 2024, transportation and storage	computed	9.2	9.197	-0.0%	yes	yes	the OECD's rule, copy of 16 July 2025
+page 13	OECD, points gained 2021 to 2024, information and communication	computed	20	20.041	+0.2%	yes	yes	difference of two averages
+page 13	OECD, points gained 2021 to 2024, professional services	computed	13	12.983	-0.1%	yes	yes	difference of two averages
+page 13	OECD, points gained 2021 to 2024, wholesale trade, 'about 8'	computed	8	8.440	+5.5%	no	yes	difference of two averages
+page 13	OECD, percent gained 2021 to 2024, transportation and storage, 'about 60%'	computed	60	63.039	+5.1%	no		ratio of two averages; the paper's words are round
+page 13	OECD, percent gained 2021 to 2024, manufacturing, 'about 70%'	computed	70	70.901	+1.3%	yes		ratio of two averages; the paper's words are round
+page 10	EU 2024, autonomous robots and vehicles, GE250 employees	looked up	7.2	7.190	-0.1%	yes	yes	cell of Eurostat isoc_eb_ai, table of 15 June 2026
+page 10	EU 2024, autonomous robots and vehicles, 10-49 employees	looked up	0.7	0.660	-5.7%	no	yes	cell of Eurostat isoc_eb_ai, table of 15 June 2026
+page 10	EU 2024, natural language generation, GE250 employees	looked up	16.7	16.640	-0.4%	yes	no	cell of Eurostat isoc_eb_ai, table of 15 June 2026
+page 10	EU 2024, natural language generation, 10-49 employees	looked up	4.6	4.580	-0.4%	yes	yes	cell of Eurostat isoc_eb_ai, table of 15 June 2026

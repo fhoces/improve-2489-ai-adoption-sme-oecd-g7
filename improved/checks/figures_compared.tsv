@@ -1,0 +1,94 @@
+figure	area	item	kind	drawn	this code	difference	agrees
+Figure 1	OECD	2020	computed	5.590	5.623	+0.033	yes
+Figure 1	OECD	2021	computed	7.240	7.261	+0.021	yes
+Figure 1	OECD	2022	computed	8.020	8.062	+0.042	no
+Figure 1	OECD	2023	computed	8.490	8.535	+0.045	no
+Figure 1	OECD	2024	computed	13.980	13.999	+0.019	yes
+Figure 2	KOR	10 or more	looked up	30.200	30.280	+0.080	yes
+Figure 2	DNK	10 or more	looked up	27.540	27.584	+0.044	yes
+Figure 2	SWE	10 or more	looked up	24.980	25.092	+0.112	no
+Figure 2	BEL	10 or more	looked up	24.680	24.712	+0.032	yes
+Figure 2	FIN	10 or more	looked up	24.270	24.368	+0.098	yes
+Figure 2	LUX	10 or more	looked up	23.650	23.728	+0.078	yes
+Figure 2	NLD	10 or more	looked up	23.040	23.064	+0.024	yes
+Figure 2	SVN	10 or more	looked up	20.790	20.894	+0.104	no
+Figure 2	NOR	10 or more	looked up	20.690	20.773	+0.082	yes
+Figure 2	AUT	10 or more	looked up	20.170	20.270	+0.100	no
+Figure 2	DEU	10 or more	looked up	19.760	19.753	-0.007	yes
+Figure 2	IRL	10 or more	looked up	14.850	14.896	+0.046	yes
+Figure 2	OECD	10 or more	computed	13.930	13.999	+0.069	yes
+Figure 2	EST	10 or more	looked up	13.830	13.894	+0.064	yes
+Figure 2	ESP	10 or more	looked up	11.270	11.305	+0.035	yes
+Figure 2	CZE	10 or more	looked up	11.170	11.256	+0.086	yes
+Figure 2	SVK	10 or more	looked up	10.760	10.783	+0.023	yes
+Figure 2	FRA	10 or more	looked up	9.840	9.909	+0.069	yes
+Figure 2	GRC	10 or more	looked up	9.730	9.814	+0.084	yes
+Figure 2	CHE	10 or more	looked up	9.530	9.556	+0.026	yes
+Figure 2	NZL	10 or more	looked up	9.020	9.024	+0.004	yes
+Figure 2	LVA	10 or more	looked up	8.810	8.834	+0.024	yes
+Figure 2	LTU	10 or more	looked up	8.710	8.761	+0.051	yes
+Figure 2	PRT	10 or more	looked up	8.610	8.626	+0.016	yes
+Figure 2	CAN	10 or more	looked up	8.300	8.300	+0.000	yes
+Figure 2	ITA	10 or more	looked up	8.100	8.196	+0.096	yes
+Figure 2	HUN	10 or more	looked up	7.380	7.412	+0.032	yes
+Figure 2	COL	10 or more	looked up	7.180	7.185	+0.005	yes
+Figure 2	POL	10 or more	looked up	5.840	5.898	+0.058	yes
+Figure 2	USA	10 or more	looked up	5.540	5.652	+0.112	no
+Figure 2	TUR	10 or more	looked up	4.410	4.425	+0.015	yes
+Figure 2	GBR	10 or more	looked up	4.100	4.110	+0.010	yes
+Figure 2	ISR	10 or more	looked up	3.590	3.695	+0.105	no
+Figure 2	JPN	10 or more	looked up	3.490	3.520	+0.030	yes
+Figure 2	AUS	10 or more	looked up	3.390	3.390	+0.000	yes
+Figure 4	C	2021	computed	7.210	7.246	+0.036	yes
+Figure 4	C	2022	computed	8.200	8.207	+0.007	yes
+Figure 4	C	2023	computed	8.000	8.007	+0.007	yes
+Figure 4	C	2024	computed	12.350	12.384	+0.034	yes
+Figure 4	F	2021	computed	3.260	3.299	+0.039	yes
+Figure 4	F	2022	computed	4.050	4.037	-0.013	yes
+Figure 4	F	2023	computed	4.150	4.201	+0.051	yes
+Figure 4	F	2024	computed	7.210	7.241	+0.031	yes
+Figure 4	G46	2021	computed	6.420	6.475	+0.055	yes
+Figure 4	G46	2022	computed	7.510	7.547	+0.037	yes
+Figure 4	G46	2023	computed	8.600	8.636	+0.036	yes
+Figure 4	G46	2024	computed	14.920	14.914	-0.006	yes
+Figure 4	G47	2021	computed	5.230	5.290	+0.060	yes
+Figure 4	G47	2022	computed	5.630	5.644	+0.014	yes
+Figure 4	G47	2023	computed	6.030	6.037	+0.007	yes
+Figure 4	G47	2024	computed	11.560	11.602	+0.042	yes
+Figure 4	H	2021	computed	5.630	5.641	+0.011	yes
+Figure 4	H	2022	computed	6.120	6.162	+0.042	yes
+Figure 4	H	2023	computed	6.520	6.539	+0.019	yes
+Figure 4	H	2024	computed	9.190	9.197	+0.007	yes
+Figure 4	I	2021	computed	3.160	3.165	+0.005	yes
+Figure 4	I	2022	computed	3.950	3.940	-0.010	yes
+Figure 4	I	2023	computed	4.840	4.815	-0.025	yes
+Figure 4	I	2024	computed	7.800	7.842	+0.042	yes
+Figure 4	J	2021	computed	24.420	24.415	-0.005	yes
+Figure 4	J	2022	computed	25.700	25.673	-0.027	yes
+Figure 4	J	2023	computed	28.070	28.097	+0.027	yes
+Figure 4	J	2024	computed	44.490	44.456	-0.034	yes
+Figure 4	L	2021	computed	5.730	5.738	+0.008	yes
+Figure 4	L	2022	computed	8.500	8.530	+0.030	yes
+Figure 4	L	2023	computed	8.890	8.873	-0.017	yes
+Figure 4	L	2024	computed	13.340	13.340	+0.000	yes
+Figure 4	M	2021	computed	12.950	12.908	-0.042	yes
+Figure 4	M	2022	computed	14.230	14.270	+0.040	yes
+Figure 4	M	2023	computed	15.020	15.003	-0.017	yes
+Figure 4	M	2024	computed	25.900	25.891	-0.009	yes
+Figure 4	N	2021	computed	7.510	7.474	-0.036	yes
+Figure 4	N	2022	computed	8.000	8.037	+0.037	yes
+Figure 4	N	2023	computed	8.600	8.589	-0.011	yes
+Figure 4	N	2024	computed	15.020	15.016	-0.004	yes
+Figure A.1	USA	2023	computed	4.920	4.900	-0.020	yes
+Figure A.1	USA	2024	computed	6.200	6.200	-0.000	yes
+Figure A.1	USA	2025	computed	9.230	9.250	+0.020	yes
+Figure A.1	FRA	2023	looked up	5.880	5.885	+0.005	yes
+Figure A.1	FRA	2024	looked up	9.870	9.909	+0.039	yes
+Figure A.2	FRA	ratio	computed	3.848	3.847	-0.001	yes
+Figure A.1	DEU	2023	looked up	11.570	11.553	-0.018	yes
+Figure A.1	DEU	2024	looked up	19.710	19.753	+0.043	yes
+Figure A.2	DEU	ratio	computed	2.849	2.849	-0.001	yes
+Figure A.1	ITA	2023	looked up	5.030	5.045	+0.015	yes
+Figure A.1	ITA	2024	looked up	8.160	8.196	+0.036	yes
+Figure A.2	ITA	ratio	computed	4.719	4.719	-0.000	yes
+Figure A.2	USA	ratio	computed	1.668	1.669	+0.000	yes

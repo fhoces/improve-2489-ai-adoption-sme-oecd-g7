@@ -1,0 +1,50 @@
+ok    MAIN OUTPUT, United States, large over small firms, computed: 1.6687 against 1.6684 drawn (the paper prints no value)
+ok    same, copy of 17 July 2025: 1.6687
+ok    same, copy of 31 July 2025: 1.6687
+ok    same, Census site today, workbook AI Core Questions: 1.6687
+      not used, other choice, waves by reference period in June (202513 and 202514), copy of 17 July 2025: 1.5280 (-8.4%, within 4 percent: no)
+      not used, other choice, last two waves in the copy of 31 July 2025 (202514 and 202515): 1.6067 (-3.7%, within 4 percent: yes)
+      not used, other choice, wave 202512 alone: 1.7975 (+7.7%, within 4 percent: no)
+      not used, other choice, wave 202513 alone: 1.5432 (-7.5%, within 4 percent: no)
+      not used, other choice, mean of the two waves' ratios: 1.6703 (+0.1%, within 4 percent: yes)
+      not used, other choice, smaller firms of 10 to 19 employees: 1.6584 (-0.6%, within 4 percent: yes)
+      not used, other choice, question on the next six months: 1.7215 (+3.2%, within 4 percent: yes)
+      not used, other year, December 2024 (202425 and 202426): 2.1188 (+27.0%, within 4 percent: no)
+      not used, other year, December 2023 (202325 and 202326): 1.9054 (+14.2%, within 4 percent: no)
+ok    computed, OECD 2024 or latest, 250 or more employees: 40.005 against 40
+      not used, computed, other choice, OECD 2024 or latest, 250 or more employees: 37.751 against 40 (-5.6%)
+      not used, computed, table of today, OECD 2024 or latest, 250 or more employees: 40.700 against 40 (+1.7%)
+ok    looked up, OECD 2024 or latest, 250 or more employees: 40.005 against 40
+ok    computed, OECD 2024 or latest, 50 to 249 employees: 20.444 against 20.4
+      not used, computed, other choice, OECD 2024 or latest, 50 to 249 employees: 19.223 against 20.4 (-5.8%)
+      not used, computed, table of today, OECD 2024 or latest, 50 to 249 employees: 20.769 against 20.4 (+1.8%)
+ok    looked up, OECD 2024 or latest, 50 to 249 employees: 20.444 against 20.4
+ok    computed, OECD 2024 or latest, 10 to 49 employees: 11.919 against 11.9
+      not used, computed, other choice, OECD 2024 or latest, 10 to 49 employees: 11.195 against 11.9 (-5.9%)
+      not used, computed, table of today, OECD 2024 or latest, 10 to 49 employees: 12.147 against 11.9 (+2.1%)
+ok    looked up, OECD 2024 or latest, 10 to 49 employees: 11.919 against 11.9
+ok    computed, OECD, large over small firms: 3.356 against more than 3
+ok    computed, OECD 2020, 10 or more employees: 5.623 against 5.6
+ok    computed, OECD 2024, 10 or more employees: 13.999 against 14
+ok    computed, OECD 2024, information and communication, 'almost 45': 44.456 against 45
+ok    computed, OECD 2024, professional services, 'more than 25': 25.891 against 25
+ok    computed, OECD 2024, construction: 7.241 against 7.2
+ok    computed, OECD 2024, accommodation and food: 7.842 against 7.8
+ok    computed, OECD 2024, transportation and storage: 9.197 against 9.2
+ok    computed, OECD, points gained 2021 to 2024, information and communication: 20.041 against 20
+ok    computed, OECD, points gained 2021 to 2024, professional services: 12.983 against 13
+ok    computed, OECD, points gained 2021 to 2024, wholesale trade, 'about 8': 8.440 against 8
+MISS  computed, OECD, percent gained 2021 to 2024, transportation and storage, 'about 60%': 63.039 against 60
+ok    computed, OECD, percent gained 2021 to 2024, manufacturing, 'about 70%': 70.901 against 70
+ok    looked up, EU 2024, autonomous robots and vehicles, GE250 employees: 7.190 against 7.2
+ok    looked up, EU 2024, autonomous robots and vehicles, 10-49 employees: 0.660 against 0.7
+ok    looked up, EU 2024, natural language generation, GE250 employees: 16.640 against 16.7
+ok    looked up, EU 2024, natural language generation, 10-49 employees: 4.580 against 4.6
+ok    averaging rule against the OECD's own cells: 69 of 69 equal to six decimals
+ok    newest year of each country equals the list in the note of Figure 2 (10 countries before 2024)
+ok    the OECD's own cells replaced by 999: the computed averages do not move
+MISS  Figure 1: 3 of 5 drawn values within one pixel; largest gap 0.04 (OECD)
+MISS  Figure 2: 30 of 35 drawn values within one pixel; largest gap 0.11 (SWE)
+ok    Figure 4: 40 of 40 drawn values within one pixel
+ok    Figure A.1: 9 of 9 drawn values within one pixel
+ok    Figure A.2: 4 of 4 drawn values within one pixel

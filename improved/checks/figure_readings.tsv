@@ -1,0 +1,104 @@
+figure	area	item	drawn value	one pixel is worth
+Figure A.2	CAN	ratio	1.9025	0.002
+Figure A.2	FRA	ratio	3.8481	0.002
+Figure A.2	DEU	ratio	2.8495	0.002
+Figure A.2	ITA	ratio	4.7194	0.002
+Figure A.2	JPN	ratio	2.0127	0.002
+Figure A.2	GBR	ratio	1.8853	0.002
+Figure A.2	USA	ratio	1.6684	0.002
+Figure 1	OECD	2020	5.59	0.04
+Figure 1	OECD	2021	7.24	0.04
+Figure 1	OECD	2022	8.02	0.04
+Figure 1	OECD	2023	8.49	0.04
+Figure 1	OECD	2024	13.98	0.04
+Figure 2	KOR	10 or more	30.20	0.10
+Figure 2	DNK	10 or more	27.54	0.10
+Figure 2	SWE	10 or more	24.98	0.10
+Figure 2	BEL	10 or more	24.68	0.10
+Figure 2	FIN	10 or more	24.27	0.10
+Figure 2	LUX	10 or more	23.65	0.10
+Figure 2	NLD	10 or more	23.04	0.10
+Figure 2	SVN	10 or more	20.79	0.10
+Figure 2	NOR	10 or more	20.69	0.10
+Figure 2	AUT	10 or more	20.17	0.10
+Figure 2	DEU	10 or more	19.76	0.10
+Figure 2	IRL	10 or more	14.85	0.10
+Figure 2	OECD	10 or more	13.93	0.10
+Figure 2	EST	10 or more	13.83	0.10
+Figure 2	ESP	10 or more	11.27	0.10
+Figure 2	CZE	10 or more	11.17	0.10
+Figure 2	SVK	10 or more	10.76	0.10
+Figure 2	FRA	10 or more	9.84	0.10
+Figure 2	GRC	10 or more	9.73	0.10
+Figure 2	CHE	10 or more	9.53	0.10
+Figure 2	NZL	10 or more	9.02	0.10
+Figure 2	LVA	10 or more	8.81	0.10
+Figure 2	LTU	10 or more	8.71	0.10
+Figure 2	PRT	10 or more	8.61	0.10
+Figure 2	CAN	10 or more	8.30	0.10
+Figure 2	ITA	10 or more	8.10	0.10
+Figure 2	HUN	10 or more	7.38	0.10
+Figure 2	COL	10 or more	7.18	0.10
+Figure 2	POL	10 or more	5.84	0.10
+Figure 2	USA	10 or more	5.54	0.10
+Figure 2	TUR	10 or more	4.41	0.10
+Figure 2	GBR	10 or more	4.10	0.10
+Figure 2	ISR	10 or more	3.59	0.10
+Figure 2	JPN	10 or more	3.49	0.10
+Figure 2	AUS	10 or more	3.39	0.10
+Figure 4	C	2021	7.21	0.10
+Figure 4	C	2022	8.20	0.10
+Figure 4	C	2023	8.00	0.10
+Figure 4	C	2024	12.35	0.10
+Figure 4	F	2021	3.26	0.10
+Figure 4	F	2022	4.05	0.10
+Figure 4	F	2023	4.15	0.10
+Figure 4	F	2024	7.21	0.10
+Figure 4	G46	2021	6.42	0.10
+Figure 4	G46	2022	7.51	0.10
+Figure 4	G46	2023	8.60	0.10
+Figure 4	G46	2024	14.92	0.10
+Figure 4	G47	2021	5.23	0.10
+Figure 4	G47	2022	5.63	0.10
+Figure 4	G47	2023	6.03	0.10
+Figure 4	G47	2024	11.56	0.10
+Figure 4	H	2021	5.63	0.10
+Figure 4	H	2022	6.12	0.10
+Figure 4	H	2023	6.52	0.10
+Figure 4	H	2024	9.19	0.10
+Figure 4	I	2021	3.16	0.10
+Figure 4	I	2022	3.95	0.10
+Figure 4	I	2023	4.84	0.10
+Figure 4	I	2024	7.80	0.10
+Figure 4	J	2021	24.42	0.10
+Figure 4	J	2022	25.70	0.10
+Figure 4	J	2023	28.07	0.10
+Figure 4	J	2024	44.49	0.10
+Figure 4	L	2021	5.73	0.10
+Figure 4	L	2022	8.50	0.10
+Figure 4	L	2023	8.89	0.10
+Figure 4	L	2024	13.34	0.10
+Figure 4	M	2021	12.95	0.10
+Figure 4	M	2022	14.23	0.10
+Figure 4	M	2023	15.02	0.10
+Figure 4	M	2024	25.90	0.10
+Figure 4	N	2021	7.51	0.10
+Figure 4	N	2022	8.00	0.10
+Figure 4	N	2023	8.60	0.10
+Figure 4	N	2024	15.02	0.10
+Figure A.1	CAN	2024	6.09	0.05
+Figure A.1	CAN	2025	12.21	0.05
+Figure A.1	FRA	2023	5.88	0.05
+Figure A.1	FRA	2024	9.87	0.05
+Figure A.1	DEU	2023	11.57	0.05
+Figure A.1	DEU	2024	19.71	0.05
+Figure A.1	ITA	2023	5.03	0.05
+Figure A.1	ITA	2024	8.16	0.05
+Figure A.1	JPN	2023	16.89	0.05
+Figure A.1	JPN	2024	18.38	0.05
+Figure A.1	GBR	2023	9.92	0.05
+Figure A.1	GBR	2024	16.09	0.05
+Figure A.1	GBR	2025	20.51	0.05
+Figure A.1	USA	2023	4.92	0.05
+Figure A.1	USA	2024	6.20	0.05
+Figure A.1	USA	2025	9.23	0.05
