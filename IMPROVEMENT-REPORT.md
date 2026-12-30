@@ -5,8 +5,8 @@
 | Study | AI Adoption by Small and Medium-Sized Enterprises: OECD Discussion Paper for the G7 |
 | Authors | OECD, 2025; written by Flavio Calvino, Marco Bianchini, Marguerita Lane, Jose Montegu, Vincent Verger and Slavina Ancheva |
 | Version used | PDF of December 2025, https://doi.org/10.1787/426399c1-en. Page numbers below are those of the PDF file |
-| Census score before | 3 of 7: code and data not published; the paper tabulates public surveys |
-| Census score after | 7 of 7: our code computes the main number from a public table, within 4 percent; marks "our code", "survey shares as published by the agency", "compared with the value drawn in the figure" |
+| Census score before | 2 of 6: code and data not published; the paper tabulates public surveys |
+| Census score after | 6 of 6: our code computes the main number from a public table, within 4 percent; marks "our code", "survey shares as published by the agency", "compared with the value drawn in the figure" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6 (claude-opus-5-6), under the census project's improvement protocol |
 | Cost | 4.03 dollars at API list prices: 2.29 for the searches, the code and its checks and 1.74 for the second check and this repository |
