@@ -5,14 +5,14 @@
 | Study | AI Adoption by Small and Medium-Sized Enterprises: OECD Discussion Paper for the G7 |
 | Authors | OECD, 2025; written by Flavio Calvino, Marco Bianchini, Marguerita Lane, Jose Montegu, Vincent Verger and Slavina Ancheva |
 | Version used | PDF of December 2025, https://doi.org/10.1787/426399c1-en. Page numbers below are those of the PDF file |
-| Census score before | 2 of 6: code and data not published; the paper tabulates public surveys |
+| Census score before | 3 of 6 since 31 December 2026: the OECD, the named author, posts the database that holds the adoption rates by firm size; no code is published. Before that date: 2 of 6: code and data not published; the paper tabulates public surveys |
 | Census score after | 6 of 6: our code computes the main number from a public table, within 4 percent; marks "our code", "survey shares as published by the agency", "compared with the value drawn in the figure" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6 (claude-opus-5-6), under the census project's improvement protocol |
 | Cost | 4.03 dollars at API list prices: 2.29 for the searches, the code and its checks and 1.74 for the second check and this repository |
 
 ## 1. Summary
-The authors published no code and no data file. This work adds code that computes, from public tables, how many times as often large firms use AI as small ones
+The authors published no code, and no data file with the paper. This work adds code that computes, from public tables, how many times as often large firms use AI as small ones
 in the United States: 1.669, against 1.668 drawn in the paper's Figure A.2. It also gives the paper's OECD shares by firm size, a match by construction (section 4). The answers of the firms are
 private, so the code starts from the published share of each size class. With another reading of the survey's dates the ratio is 1.53 and misses (section 6).
 
@@ -141,3 +141,9 @@ Python 3.11, numpy 1.26, openpyxl 3.1. From the folder `improved/`, about one mi
 ## Note of 29 December 2026: the 10 percent match rule
 
 On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 6 of 6, does not change.
+
+## Note of 31 December 2026: the level of the study
+
+Some levels of the census changed on this date, after a second assessment of its studies. Nothing in the code or the results of this repository changed. The level of the study as published went from 2 to 3: the OECD, its named author, posts the database that holds the adoption rates by firm size, and that counts as the authors' data. The database is the OECD's ICT Access and Usage by Businesses, which this code already reads. The level with this improvement stays at 6, and the improvement raises the study from 3 to 6.
+
+31 December 2026: as published 2 to 3 of 6; with this improvement 6 of 6, unchanged.
